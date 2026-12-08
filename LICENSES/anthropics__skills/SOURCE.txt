@@ -1,0 +1,4 @@
+이 파일은 https://github.com/anthropics/skills 의 스킬별 LICENSE.txt 입니다.
+업스트림 저장소 루트에는 LICENSE 파일이 없습니다.
+가져온 스킬(frontend-design, webapp-testing, mcp-builder, skill-creator, web-artifacts-builder, claude-api)은 Apache License 2.0 입니다.
+각 스킬 폴더의 LICENSE.txt 도 그대로 두었습니다.
