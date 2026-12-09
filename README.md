@@ -4,7 +4,7 @@
 
 기본값은 항상 **모의매매**입니다. 실제 주문은 주문 내용을 확인한 뒤 `실주문 진행해`라고 말하기 전에는 나가지 않습니다.
 
-## 설치된 스킬 (133개)
+## 설치된 스킬 (140개)
 
 ### [obra/superpowers](https://github.com/obra/superpowers) — 15개 · MIT
 
@@ -183,6 +183,47 @@ npx -y @firecrawl/anydoc <파일>
 
 - `convert-documents-to-markdown`
 
+### [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 6개 · MIT
+
+코드를 필요한 만큼만 짜게 하는 스킬입니다. 비용 띠(화면 위 비용 표시), 훅, 플러그인은 넣지 않았습니다.
+
+- `ponytail`
+- `ponytail-audit`
+- `ponytail-debt`
+- `ponytail-gain`
+- `ponytail-help`
+- `ponytail-review`
+
+### [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) — 1개 · Apache-2.0
+
+답변을 짧게 하는 스킬만 가져왔습니다. 프록시, Read less, Auto, 래퍼는 넣지 않았습니다. 짧게 말해도 한국어 문장과 매매 위험 안내는 줄이지 않습니다. 이 규칙은 `CLAUDE.md`에 있습니다.
+
+- `caveman`
+
+## 스킬 설명은 일부만 보여 줍니다
+
+Claude Code는 대화마다 스킬 이름과 설명을 읽습니다. 설명이 너무 길면 한도를 넘는 설명부터 잘립니다. 기본 한도는 약 8,000자입니다. 설명 없이 이름만 보이게 하는 공식 설정은 [`skillOverrides`](https://code.claude.com/docs/en/skills)의 `"name-only"`입니다.
+
+바꾸기 전 목록은 **54,301자**였습니다. 이름과 설명 글자만 더하면 53,637자입니다. 지금은 **7,743자**입니다. 한도보다 257자 적습니다. 이 글자 수는 설명이 있으면 `- 이름: 설명`, 없으면 `- 이름`으로 한 줄씩 이어 붙인 길이입니다. 스킬 폴더는 지우지 않았습니다. 설명이 없는 스킬도 `/이름`으로 부를 수 있고, 부르면 본문은 그대로 읽습니다.
+
+설정 위치는 `.claude/settings.json`의 `skillOverrides`입니다. 값은 `"name-only"`입니다. 여기에 없는 스킬은 이름과 설명이 둘 다 보입니다.
+
+설명을 그대로 두는 스킬은 18개입니다.
+
+- 개발 절차: `brainstorming`, `writing-plans`, `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `subagent-driven-development`, `executing-plans`
+- 거래소·백테스트: `ccxt-python`, `backtesting-frameworks`, `risk-metrics-calculation`, `backtest-expert`, `position-sizer`
+- 시장 상태: `market-breadth-analyzer`, `crypto-regime-analyzer`, `trader-memory-core`
+- 화면: `frontend-design`
+- 짧은 답과 작은 코드: `ponytail`, `caveman`
+
+`ccxt-typescript`, `ccxt-cli`, `ccxt-mcp`, `trader-risk`, `trader-entry`, `trader-exit`, `webapp-testing`, `skill-creator`, `convert-documents-to-markdown`과 나머지 트레이딩 스킬은 이름만 보입니다. 그 설명까지 넣으면 목록이 8,000자를 넘고, 그러면 남겨 둔 설명도 다시 잘립니다. `CLAUDE.md`에 적힌 이름은 설명이 없어도 그 작업에서 부릅니다.
+
+되돌리기:
+
+- 한 스킬의 설명을 다시 보이게 하려면 `skillOverrides`에서 그 이름 줄을 지웁니다.
+- 모든 설명을 다시 보이게 하려면 `skillOverrides` 블록 전체를 지웁니다. 목록이 한도를 넘으면 Claude Code가 설명을 다시 자를 수 있습니다.
+- ponytail이나 caveman을 빼려면 `.claude/skills/` 안의 해당 폴더를 지웁니다. `skillOverrides`에 그 이름이 있으면 그 줄도 지웁니다.
+
 ## 클라우드 세션에서 쓰는 도구
 
 휴대폰 Claude Code(클라우드 세션)에서만 준비합니다. 설치가 실패하거나 느려도 세션은 멈추지 않습니다. 로컬 터미널에서는 설치 스크립트가 바로 끝납니다.
@@ -222,10 +263,14 @@ Code Mode와 CodeBurn은 클라우드 세션에서 동작하지 않아서 넣지
 | ccxt/ccxt | 4 | MIT | `LICENSES/ccxt__ccxt/LICENSE.txt` |
 | wshobson/agents | 18 | MIT | `LICENSES/wshobson__agents/LICENSE` |
 | firecrawl/anydoc | 1 | MIT | `LICENSES/firecrawl__anydoc/LICENSE` |
+| DietrichGebert/ponytail | 6 | MIT | `LICENSES/DietrichGebert__ponytail/LICENSE` |
+| JuliusBrussee/caveman | 1 | Apache-2.0 | `LICENSES/JuliusBrussee__caveman/LICENSE` |
 
 Serena는 위 표에 없습니다. GPL-3.0 코드를 저장소에 넣지 않고, 세션에서 도구로만 실행합니다.
 
 anthropics/skills 저장소 루트에는 LICENSE 파일이 없습니다. 위 파일은 스킬에 들어 있는 Apache-2.0 라이선스이고, 각 스킬 폴더의 `LICENSE.txt`도 그대로 두었습니다. 설명은 `LICENSES/anthropics__skills/SOURCE.txt`에 있습니다.
+
+caveman의 저작권 고지는 `LICENSES/JuliusBrussee__caveman/NOTICE`에 있습니다.
 
 ## 휴대폰에서 쓰는 방법
 
