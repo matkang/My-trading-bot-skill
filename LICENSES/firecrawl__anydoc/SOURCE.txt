@@ -1,0 +1,1 @@
+이 폴더는 firecrawl/anydoc 저장소의 MIT 라이선스입니다. 스킬 원문은 .claude/skills/convert-documents-to-markdown/ 에 있습니다. 비공식 MCP 래퍼는 포함하지 않았습니다.
