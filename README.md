@@ -4,7 +4,7 @@
 
 기본값은 항상 **모의매매**입니다. 실제 주문은 주문 내용을 확인한 뒤 `실주문 진행해`라고 말하기 전에는 나가지 않습니다.
 
-## 설치된 스킬 (132개)
+## 설치된 스킬 (133개)
 
 ### [obra/superpowers](https://github.com/obra/superpowers) — 15개 · MIT
 
@@ -173,6 +173,42 @@
 - `python-type-safety`
 - `uv-package-manager`
 
+### [firecrawl/anydoc](https://github.com/firecrawl/anydoc) — 1개 · MIT
+
+워드, 엑셀, 파워포인트 같은 문서를 마크다운으로 바꿉니다. 비공식 MCP 서버는 넣지 않았습니다. Claude가 필요할 때 아래 명령을 실행합니다. Node.js 20 이상이 필요하고, 처음 한 번은 네트워크로 도구를 받습니다.
+
+```bash
+npx -y @firecrawl/anydoc <파일>
+```
+
+- `convert-documents-to-markdown`
+
+## 클라우드 세션에서 쓰는 도구
+
+휴대폰 Claude Code(클라우드 세션)에서만 준비합니다. 설치가 실패하거나 느려도 세션은 멈추지 않습니다. 로컬 터미널에서는 설치 스크립트가 바로 끝납니다.
+
+### RTK
+
+명령 출력(테스트, git 등)을 짧게 줄입니다. 실패한 테스트의 실패 내용은 남깁니다. 설치본은 Apache-2.0만 쓰는 `RTK_EDITION=oss`입니다.
+
+원문 출력이 필요하면 `rtk bypass <명령>`을 쓰면 됩니다.
+
+끄기: `.claude/settings.json`에서 `PreToolUse` 블록을 지웁니다. 그러면 명령은 원래대로 실행됩니다.
+
+### Serena
+
+코드 안의 함수·클래스 이름을 찾아 탐색하는 MCP 서버입니다. 공식 설치는 `uv tool install -p 3.13 serena-agent`이고, 마켓플레이스 설치는 쓰지 않습니다.
+
+Serena 애플리케이션은 GPL-3.0입니다. 이 저장소는 그 코드를 담아 다시 배포하지 않습니다. 클라우드 세션이 도구로만 설치해서 씁니다.
+
+끄기: `.mcp.json`에서 `serena` 항목을 지웁니다. 서버가 없거나 시작이 느려도 세션은 계속됩니다.
+
+자동 설치까지 끄려면 `.claude/settings.json`의 `SessionStart` 블록을 지웁니다.
+
+### 넣지 않은 것
+
+Code Mode와 CodeBurn은 클라우드 세션에서 동작하지 않아서 넣지 않았습니다.
+
 ## 라이선스
 
 `.claude/skills/` 안의 스킬은 외부 오픈소스입니다. 원본 라이선스는 `LICENSES/`에 있습니다.
@@ -185,6 +221,9 @@
 | Jakeschincariol/day-trader-skill | 11 | MIT | `LICENSES/Jakeschincariol__day-trader-skill/LICENSE` |
 | ccxt/ccxt | 4 | MIT | `LICENSES/ccxt__ccxt/LICENSE.txt` |
 | wshobson/agents | 18 | MIT | `LICENSES/wshobson__agents/LICENSE` |
+| firecrawl/anydoc | 1 | MIT | `LICENSES/firecrawl__anydoc/LICENSE` |
+
+Serena는 위 표에 없습니다. GPL-3.0 코드를 저장소에 넣지 않고, 세션에서 도구로만 실행합니다.
 
 anthropics/skills 저장소 루트에는 LICENSE 파일이 없습니다. 위 파일은 스킬에 들어 있는 Apache-2.0 라이선스이고, 각 스킬 폴더의 `LICENSE.txt`도 그대로 두었습니다. 설명은 `LICENSES/anthropics__skills/SOURCE.txt`에 있습니다.
 

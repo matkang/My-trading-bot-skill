@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "serena": {
+      "command": "bash",
+      "args": [
+        "${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/serena-mcp.sh"
+      ],
+      "env": {
+        "SERENA_USAGE_REPORTING": "false"
+      }
+    }
+  }
+}

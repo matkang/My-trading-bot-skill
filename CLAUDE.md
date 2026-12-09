@@ -5,6 +5,7 @@
 
 ## 스킬 사용
 - `.claude/skills/` 안에 설치된 스킬을 적극적으로 사용하세요. (목록은 README.md 참고)
+- Serena 도구를 쓸 수 있으면 코드 탐색은 Serena를 쓰세요. 명령의 원문 출력이 필요하면 `rtk bypass`를 쓰세요.
 - 작업 성격에 맞는 스킬이 있으면 먼저 불러서 그 절차를 따르세요.
   - 새 기능/프로그램: brainstorming → writing-plans → test-driven-development
   - 버그: systematic-debugging, 끝내기 전: verification-before-completion

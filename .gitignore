@@ -7,3 +7,6 @@
 __pycache__/
 .venv/
 node_modules/
+
+# Serena writes this at runtime. It is not part of the repo.
+.serena/
