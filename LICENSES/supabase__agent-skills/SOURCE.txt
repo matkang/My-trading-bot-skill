@@ -1,0 +1,4 @@
+이 파일은 https://github.com/supabase/agent-skills 의 LICENSE 입니다 (MIT, Copyright (c) 2026 Supabase).
+가져온 스킬: supabase → .claude/skills/supabase/, supabase-postgres-best-practices → .claude/skills/supabase-postgres-best-practices/
+설치 명령: npx skills add supabase/agent-skills --skill <이름> -a claude-code -y (프로젝트 설치, -g 없음)
+설치 시 확인한 원본 커밋: c9be0e931b7930f7d02126d04774d904c381e7d7 (skills-lock.json 기준)
