@@ -275,7 +275,7 @@ caveman의 저작권 고지는 `LICENSES/JuliusBrussee__caveman/NOTICE`에 있�
 ## 휴대폰에서 쓰는 방법
 
 1. 휴대폰 브라우저에서 [claude.ai/code](https://claude.ai/code)를 엽니다.
-2. 이 저장소(`matkang/My-trading-bot-skill`)를 엽니다.
+2. 이 저장소(`matkang/my-ai-skill`)를 엽니다.
 3. 채팅으로 하고 싶은 일을 말하면 됩니다. 터미널 명령어를 직접 입력하지 않아도 됩니다.
 
 ## 이렇게 말해 보세요
