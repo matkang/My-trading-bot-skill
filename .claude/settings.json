@@ -2,6 +2,17 @@
   "env": {
     "MCP_TIMEOUT": "60000"
   },
+  "extraKnownMarketplaces": {
+    "floorplan": {
+      "source": {
+        "source": "github",
+        "repo": "haydenschmitty/floorplan"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "floorplan@floorplan": true
+  },
   "hooks": {
     "SessionStart": [
       {
