@@ -12,6 +12,8 @@
   - 거래소 연동: ccxt-python / ccxt-typescript / ccxt-cli / ccxt-mcp
   - 백테스트·리스크: backtesting-frameworks, risk-metrics-calculation, backtest-expert, position-sizer
   - 미국 주식 데이트레이딩: trader-* 스킬
+  - 화면 디자인 리뷰(여백·글자·색): apple-hig 스킬 (애플 HIG 기준)
+  - 버튼·시트 반응·움직임: apple-design 스킬 (애플 Fluid Interfaces 기준)
 - 목록에 설명이 없는 스킬도 쓸 수 있습니다. 이 파일에 적힌 이름이면, 설명이 없어도 그 작업에서 스킬을 부르세요.
 
 ## 답변은 짧게, 빠뜨리지 말 것
