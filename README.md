@@ -4,7 +4,7 @@
 
 기본값은 항상 **모의매매**입니다. 실제 주문은 주문 내용을 확인한 뒤 `실주문 진행해`라고 말하기 전에는 나가지 않습니다.
 
-## 설치된 스킬 (140개)
+## 설치된 스킬 (141개)
 
 ### [obra/superpowers](https://github.com/obra/superpowers) — 15개 · MIT
 
@@ -200,6 +200,12 @@ npx -y @firecrawl/anydoc <파일>
 
 - `caveman`
 
+### [heydamir/unslop](https://github.com/heydamir/unslop) — 1개 · CC BY 4.0
+
+AI가 만든 티가 나는 화면을 사람이 디자인한 화면으로 바꾸는 스킬입니다. 제작: Damir Sokolovsky(@heydamir). 원본 `skills/unslop/` 폴더를 **한 글자도 고치지 않고** 그대로 넣었습니다(17개 파일, 해시 대조 동일, 원본 커밋 896748a). 저작자 표시와 라이선스 전문은 `LICENSES/heydamir__unslop/`에 있습니다. 스킬 설명이 길어(670자) 아래 '일부만 보여 줍니다' 한도를 아껴야 하면 `name-only`로 바꿀 수 있습니다.
+
+- `unslop`
+
 ## 스킬 설명은 일부만 보여 줍니다
 
 Claude Code는 대화마다 스킬 이름과 설명을 읽습니다. 설명이 너무 길면 한도를 넘는 설명부터 잘립니다. 기본 한도는 약 8,000자입니다. 설명 없이 이름만 보이게 하는 공식 설정은 [`skillOverrides`](https://code.claude.com/docs/en/skills)의 `"name-only"`입니다.
@@ -265,6 +271,7 @@ Code Mode와 CodeBurn은 클라우드 세션에서 동작하지 않아서 넣지
 | firecrawl/anydoc | 1 | MIT | `LICENSES/firecrawl__anydoc/LICENSE` |
 | DietrichGebert/ponytail | 6 | MIT | `LICENSES/DietrichGebert__ponytail/LICENSE` |
 | JuliusBrussee/caveman | 1 | Apache-2.0 | `LICENSES/JuliusBrussee__caveman/LICENSE` |
+| heydamir/unslop | 1 | CC BY 4.0 | `LICENSES/heydamir__unslop/LICENSE` (저작자 표시 유지, 인용 정보 `CITATION.cff`) |
 
 Serena는 위 표에 없습니다. GPL-3.0 코드를 저장소에 넣지 않고, 세션에서 도구로만 실행합니다.
 
